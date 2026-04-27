@@ -4,30 +4,30 @@ html {
 }
 
 
-.header{  
+.header {
   background-color: #2d3e52;
   top: 0;
   position: -webkit-sticky;
-  position: sticky;  
+  position: sticky;
   z-index: 1;
-  margin: 0px 0px 0px 0px; 
+  margin: 0px 0px 0px 0px;
   height: 50px;
 }
 
-.header img{
+.header img {
   height: 30px;
   padding: 10px;
 }
 
-.main img{
-    padding-top: 10px;
-    margin-left:30px;
-    float:left;
-    height:100px;
-    z-index: 1;
+.main img {
+  padding-top: 10px;
+  margin-left: 30px;
+  float: left;
+  height: 100px;
+  z-index: 1;
 }
 
-.main{
+.main {
   background-color: #453225;
   min-width: 400px;
   min-height: 600x;
@@ -35,54 +35,54 @@ html {
   margin-left: 1%;
   width: 30%;
   height: 600px;
-  float:left;
-  border-radius:1% 1% 1% 1%;
+  float: left;
+  border-radius: 1% 1% 1% 1%;
   box-shadow: 3px 3px 0px #AAAAAA;
 }
 
 
-.main h1{
-    font-family: 'Open Sans', sans-serif;
-    font-size:36px;
-    color:#FFFFFF;
-    margin-left: 120px;
-    padding-top: 40px;
-    height: 30px;
+.main h1 {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 36px;
+  color: #FFFFFF;
+  margin-left: 120px;
+  padding-top: 40px;
+  height: 30px;
 }
 
-.main h2{
-    text-align: center;
-    font-family: 'Open Sans',sans-serif;
-    font-size:22px;
-    color: #FFFFFF;
-    margin-left: 0%;
-    padding: 50px 0px 0px 0px;
-    float:top;
+.main h2 {
+  text-align: center;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 22px;
+  color: #FFFFFF;
+  margin-left: 0%;
+  padding: 50px 0px 0px 0px;
+  float: top;
 }
 
 
-.main h3{ 
-    background-color: #453225;
-    font-family: 'Open Sans', sans-serif;
-    font-size:15px;
-    color:#FFFFFF;
-    text-align: left;
-    margin-left: 10%;
-    padding-top: -20px;
-    width: 80%;
-    height: 60%;
-    float:top;
+.main h3 {
+  background-color: #453225;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 15px;
+  color: #FFFFFF;
+  text-align: left;
+  margin-left: 10%;
+  padding-top: -20px;
+  width: 80%;
+  height: 60%;
+  float: top;
 }
 
-h1{
-    text-align: left;
+h1 {
+  text-align: left;
 }
 
-h2{
-    text-align: left;
+h2 {
+  text-align: left;
 }
 
-.demo{
+.demo {
   min-height: 600px;
   margin-top: 2%;
   position: relative;
@@ -94,57 +94,57 @@ h2{
   margin-right: auto;
   height: 600px;
   width: 60%;
-  float:left;
-  border-radius:1% 1% 1% 1%;
+  float: left;
+  border-radius: 1% 1% 1% 1%;
   box-shadow: 3px 3px 0px #AAAAAA;
 }
 
-.demo h1{
-   
+.demo h1 {
+
   font-family: 'Open Sans', sans-serif;
   color: #FFFFFF;
   font-weight: 700;
-  padding:60px 0px 2% 0px;
-  font-size:50px;
+  padding: 60px 0px 2% 0px;
+  font-size: 50px;
   text-shadow: 1px 1px 0px #000000;
 
 }
 
 
-.demo h2{
+.demo h2 {
   font-family: 'Open Sans', sans-serif;
   color: #FFFFFF;
   font-weight: 600;
-  font-size:24px;
-  width:60%;
+  font-size: 24px;
+  width: 60%;
   text-shadow: 1px 1px 0px #000000;
 }
 
-.demo label{
-   
+.demo label {
+
   font-family: "Sofia";
   color: #FFFFFF;
-  font-size:24px;
+  font-size: 24px;
   font-weight: 600;
   text-shadow: 1px 1px 0px #000000;
 }
 
-input{
-    padding-left:20px;
-    font-family: "Sofia";
-    color: #000000;
-    font-size:15px;
-    width: 350px;
-    height: 40px;
-    float:left;
-    border-radius:12px 0px 0px 12px;
+input {
+  padding-left: 20px;
+  font-family: "Sofia";
+  color: #000000;
+  font-size: 15px;
+  width: 350px;
+  height: 40px;
+  float: left;
+  border-radius: 12px 0px 0px 12px;
 }
 
 .button {
   display: inline-block;
-  border-radius:0px 12px 12px 0px;
+  border-radius: 0px 12px 12px 0px;
   background-color: #f4511e;
-  font-family:  'Oswald',sans-serif;
+  font-family: 'Oswald', sans-serif;
   /* text-shadow: 2px 2px 0px #000000; */
   border: none;
   color: #FFFFFF;
@@ -155,7 +155,7 @@ input{
   height: 40px;
   width: 150px;
   cursor: pointer;
-  float:left;  
+  float: left;
 }
 
 .button span {
@@ -184,22 +184,27 @@ input{
 }
 
 
-#loaderlabel{
+#loaderlabel {
   position: absolute;
   left: 200px;
   top: 410px;
   z-index: 1;
-  font-family: 'Open Sans',sans-serif;
+  font-family: 'Open Sans', sans-serif;
   color: #FFFFFF;
-  font-size:20px;
-  font-weight: 600;  
+  font-size: 20px;
+  font-weight: 600;
   animation: fade;
-    
+
 }
 
 @keyframes fade {
-  from{ z-index: 1;}
-to{ z-index: -1;}
+  from {
+    z-index: 1;
+  }
+
+  to {
+    z-index: -1;
+  }
 }
 
 #loader {
@@ -218,13 +223,23 @@ to{ z-index: -1;}
 }
 
 @-webkit-keyframes spin {
-  0% { -webkit-transform: rotate(0deg); }
-  100% { -webkit-transform: rotate(360deg); }
+  0% {
+    -webkit-transform: rotate(0deg);
+  }
+
+  100% {
+    -webkit-transform: rotate(360deg);
+  }
 }
 
 @keyframes spin {
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(360deg); }
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
 }
 
 /* Add animation to "page content" */
@@ -237,13 +252,27 @@ to{ z-index: -1;}
 }
 
 @-webkit-keyframes animatebottom {
-  from { bottom:-100px; opacity:0 } 
-  to { bottom:0px; opacity:1 }
+  from {
+    bottom: -100px;
+    opacity: 0
+  }
+
+  to {
+    bottom: 0px;
+    opacity: 1
+  }
 }
 
-@keyframes animatebottom { 
-  from{ bottom:-100px; opacity:0 } 
-  to{ bottom:0; opacity:1 }
+@keyframes animatebottom {
+  from {
+    bottom: -100px;
+    opacity: 0
+  }
+
+  to {
+    bottom: 0;
+    opacity: 1
+  }
 }
 
 #myDiv {
@@ -252,11 +281,60 @@ to{ z-index: -1;}
 }
 
 a:link {
-    color: #3498db;
+  color: #3498db;
 }
+
 a:hover {
-    color: #ff7700;
-}            
+  color: #ff7700;
+}
+
 a:active {
-    color: green;
+  color: green;
+}
+
+/* Styling for prediction result display */
+#resultContainer {
+  margin-top: 20px;
+  padding: 15px 20px;
+  border-radius: 8px;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  text-align: center;
+  display: none;
+  animation: slideIn 0.3s ease-in;
+}
+
+/* Positive sentiment styling */
+.result-positive {
+  background-color: #d4edda;
+  color: #155724;
+  border: 2px solid #28a745;
+}
+
+/* Negative sentiment styling */
+.result-negative {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 2px solid #f5c6cb;
+}
+
+/* Error message styling */
+.result-error {
+  background-color: #fff3cd;
+  color: #856404;
+  border: 2px solid #ffc107;
+}
+
+/* Animation for result appearance */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
